@@ -1,0 +1,84 @@
+2025-10-06 14:05:40 [Test worker] INFO  ApiRequest - Performed GET public/v2/users
+2025-10-06 14:05:41 [Test worker] WARN  ApiRequest - Response is 
+[
+    {
+        "id": 8170372,
+        "name": "Sam",
+        "email": "sam16@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8170370,
+        "name": "Sam",
+        "email": "sam15@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8170358,
+        "name": "Sam",
+        "email": "sam14@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8170357,
+        "name": "Sam",
+        "email": "sam13@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8170092,
+        "name": "Sam",
+        "email": "sam11@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8169965,
+        "name": "John",
+        "email": "john1234@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8169963,
+        "name": "John",
+        "email": "john123@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8169922,
+        "name": "Asan",
+        "email": "asan8@mail.ru",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8169921,
+        "name": "Asan",
+        "email": "asan7@mail.ru",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8169912,
+        "name": "Asan",
+        "email": "asan6@mail.ru",
+        "gender": "male",
+        "status": "active"
+    }
+]
+2025-10-06 14:07:19 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
+2025-10-06 14:07:19 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Sam","email":"sam17@gmail.com","gender":"male","status":"active"}
+2025-10-06 14:07:19 [Test worker] WARN  ApiRequest - Response is 
+{
+    "id": 8170382,
+    "name": "Sam",
+    "email": "sam17@gmail.com",
+    "gender": "male",
+    "status": "active"
+}
