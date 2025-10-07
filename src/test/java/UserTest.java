@@ -1,14 +1,17 @@
 import asserts.ApiAssert;
-import config.ConfigurationManager;
-import contoller.UserController;
+import entities.Post;
 import io.qameta.allure.Description;
+import io.restassured.response.Response;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import entities.User;
 import staticData.StatusCodes;
+import utils.EntityGenerator;
 
 import static io.qameta.allure.Allure.step;
+import static org.hamcrest.Matchers.equalTo;
+import static staticData.ErrorMessages.EMAIL_HAS_ALREADY_BEEN_TAKEN;
 
 public class UserTest extends BaseApiTest{
 
@@ -64,18 +67,49 @@ public class UserTest extends BaseApiTest{
     }
 
     @Test
+    @Tag("smoke")
+    @Description("create user with valid data")
     void createUserWithValidData() {
-        UserController userController = new UserController(ConfigurationManager.getAppConfig().baseUrl());
+        User user = EntityGenerator.generateUser();
+
+        User createdUser = gorestApp.getUserController().createUser(user);
+
+        ApiAssert.assertThat(gorestApp.getUserController().getResponse())
+                .isCorrectStatusCode(StatusCodes.HTTP_CREATED);
+
+        Assertions.assertEquals("cloudflare", gorestApp.getUserController()
+                .getResponse().getHeader("Server"));
+
+
+        Assertions.assertTrue(gorestApp.getUserController()
+                .getResponse().getTime() <= 5000, "The server did not return the answer within 5000 m/seconds, Actual return time is: " + gorestApp.getUserController()
+                .getResponse().getTime());
+
+        Assertions.assertTrue(gorestApp.getUserController()
+                .getResponse().getBody().asString().length() < 500, "Response size must be under 500 kb, Actual size is: " + gorestApp.getUserController()
+                .getResponse().getBody().asString().length());
+
+        Post post = gorestApp.getPostController().createPost(EntityGenerator.generatePost(), createdUser.getId());
+    }
+
+    @Test
+    void createNewUserWithInvalidData() {
         User user = User.builder()
-                .name("Sam")
-                .email("sam17@gmail.com")
+                .name("Kaniet")
+                .email("test@test.com")
                 .gender("male")
                 .status("active")
                 .build();
 
-        User createdUser = userController.createUser(user);
+        Response response = gorestApp.getUserController().createUserNegative(user);
 
-        ApiAssert.assertThat(userController.getResponse())
-                .isCorrectStatusCode(StatusCodes.HTTP_CREATED);
+        ApiAssert.assertThat(gorestApp.getUserController().getResponse())
+                .isCorrectStatusCode(StatusCodes.HTTP_SC_UNPROCESSABLE_ENTITY);
+
+        step("проверка валидации поля email has already been taken", () -> {
+            response.then()
+                    .body("[0].field", equalTo("email"))
+                    .body("[0].message", equalTo(EMAIL_HAS_ALREADY_BEEN_TAKEN));
+        });
     }
 }

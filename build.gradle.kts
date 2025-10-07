@@ -57,6 +57,7 @@ dependencies {
     implementation("io.qameta.allure:allure-junit5:${allureVersion}")
     implementation("org.aspectj:aspectjtools:1.9.22")
     implementation("org.aspectj:aspectjweaver:1.9.22")
+    implementation("com.github.javafaker:javafaker:1.0.2")
 }
 
 tasks.test {

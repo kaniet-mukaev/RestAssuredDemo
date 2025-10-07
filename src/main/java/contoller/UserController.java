@@ -1,6 +1,7 @@
 package contoller;
 
 import io.qameta.allure.Step;
+import io.restassured.response.Response;
 import lombok.Getter;
 import utils.ObjectConverter;
 import entities.User;
@@ -24,5 +25,12 @@ public class UserController extends ApiRequest {
     public User createUser(User user) {
         this.response = post(getEndpoint(PUBLIC, V2, USERS), ObjectConverter.convertJavaObjectToJsonObject(user));
         return this.response.as(User.class);
+    }
+
+    @Step("create new user negative case {0}")
+    public Response createUserNegative(User user) {
+        this.response = post(getEndpoint(PUBLIC, V2, USERS),
+                ObjectConverter.convertJavaObjectToJsonObject(user));
+        return this.response;
     }
 }
