@@ -1,8 +1,10 @@
 package asserts;
 
 import entities.BaseEntity;
+import lombok.extern.slf4j.Slf4j;
 import org.assertj.core.api.Assertions;
 
+@Slf4j
 public class EntityAssert {
     protected BaseEntity entity;
 
@@ -11,9 +13,11 @@ public class EntityAssert {
     }
 
     public void isEquals(BaseEntity expectedEntity) {
-        Assertions.assertThat(this.entity.isEquals(expectedEntity))
-                .withFailMessage("Objects is not equals, parameters is not match: %s",
-                        this.entity.getClass().getName())
-                .isTrue();
+        Assertions.assertThat(entity)
+                .usingRecursiveComparison()
+                .ignoringActualNullFields()
+                .ignoringExpectedNullFields()
+                .isEqualTo(expectedEntity);
+        log.info("Actual entity is equal to expected, \nActual : {}, \nExpected : {}", entity, expectedEntity);
     }
 }

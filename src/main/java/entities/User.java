@@ -8,12 +8,12 @@ import lombok.experimental.FieldDefaults;
 @NoArgsConstructor
 @Getter
 @Setter
-@EqualsAndHashCode
 @Builder
 @JsonIgnoreProperties(ignoreUnknown = true)
 @FieldDefaults(level = AccessLevel.PRIVATE)
 @ToString
-public class User {
+@EqualsAndHashCode(callSuper = false)
+public class User extends BaseEntity{
     int id;
     String name;
     String email;

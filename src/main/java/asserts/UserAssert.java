@@ -1,6 +1,7 @@
 package asserts;
 
 import entities.BaseEntity;
+import entities.User;
 
 public class UserAssert extends EntityAssert{
 
@@ -8,8 +9,7 @@ public class UserAssert extends EntityAssert{
         super(entity);
     }
 
-    public static UserAssert assertThat(BaseEntity entity) {
-        return new UserAssert(entity);
+    public static UserAssert assertThat(User user) {
+        return new UserAssert(user);
     }
-
 }

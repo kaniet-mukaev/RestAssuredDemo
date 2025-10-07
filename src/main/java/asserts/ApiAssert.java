@@ -1,5 +1,6 @@
 package asserts;
 
+import entities.User;
 import io.restassured.response.Response;
 import staticData.StatusCodes;
 
@@ -26,4 +27,7 @@ public class ApiAssert {
         return this;
     }
 
+    public UserAssert assertUser(User user) {
+        return UserAssert.assertThat(user);
+    }
 }

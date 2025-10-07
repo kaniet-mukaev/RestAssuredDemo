@@ -1,84 +1,370 @@
-2025-10-06 14:05:40 [Test worker] INFO  ApiRequest - Performed GET public/v2/users
-2025-10-06 14:05:41 [Test worker] WARN  ApiRequest - Response is 
+2025-10-07 10:34:49 [Test worker] INFO  ApiRequest - Performed GET public/v2/users
+2025-10-07 10:34:50 [Test worker] WARN  ApiRequest - Response is 
 [
     {
-        "id": 8170372,
+        "id": 8171875,
+        "name": "Mr. Dhanadeepa Mehrotra",
+        "email": "mehrotra_mr_dhanadeepa@jenkins.example",
+        "gender": "female",
+        "status": "inactive"
+    },
+    {
+        "id": 8171874,
+        "name": "Budhil Guneta",
+        "email": "guneta_budhil@dicki.test",
+        "gender": "female",
+        "status": "active"
+    },
+    {
+        "id": 8171873,
+        "name": "Vedanga Adiga",
+        "email": "adiga_vedanga@ortiz-daugherty.example",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8171872,
+        "name": "Shiv Deshpande",
+        "email": "shiv_deshpande@rosenbaum-bogisich.example",
+        "gender": "female",
+        "status": "inactive"
+    },
+    {
+        "id": 8171871,
+        "name": "Devajyoti Kaul",
+        "email": "devajyoti_kaul@pagac-legros.test",
+        "gender": "female",
+        "status": "active"
+    },
+    {
+        "id": 8171870,
+        "name": "Chandraayan Patil",
+        "email": "chandraayan_patil@lebsack.example",
+        "gender": "male",
+        "status": "inactive"
+    },
+    {
+        "id": 8171869,
+        "name": "Miss Hiranya Mehrotra",
+        "email": "mehrotra_miss_hiranya@osinski.test",
+        "gender": "female",
+        "status": "inactive"
+    },
+    {
+        "id": 8171868,
+        "name": "Atmaja Prajapat",
+        "email": "atmaja_prajapat@macgyver.test",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8171867,
+        "name": "Gemini Johar",
+        "email": "johar_gemini@huels.test",
+        "gender": "male",
+        "status": "inactive"
+    },
+    {
+        "id": 8171866,
+        "name": "Narendra Desai",
+        "email": "desai_narendra@marvin-ruecker.example",
+        "gender": "female",
+        "status": "inactive"
+    }
+]
+2025-10-07 10:37:34 [Test worker] INFO  ApiRequest - Performed GET public/v2/users
+2025-10-07 10:37:35 [Test worker] WARN  ApiRequest - Response is 
+[
+    {
+        "id": 8171875,
+        "name": "Mr. Dhanadeepa Mehrotra",
+        "email": "mehrotra_mr_dhanadeepa@jenkins.example",
+        "gender": "female",
+        "status": "inactive"
+    },
+    {
+        "id": 8171874,
+        "name": "Budhil Guneta",
+        "email": "guneta_budhil@dicki.test",
+        "gender": "female",
+        "status": "active"
+    },
+    {
+        "id": 8171873,
+        "name": "Vedanga Adiga",
+        "email": "adiga_vedanga@ortiz-daugherty.example",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8171872,
+        "name": "Shiv Deshpande",
+        "email": "shiv_deshpande@rosenbaum-bogisich.example",
+        "gender": "female",
+        "status": "inactive"
+    },
+    {
+        "id": 8171871,
+        "name": "Devajyoti Kaul",
+        "email": "devajyoti_kaul@pagac-legros.test",
+        "gender": "female",
+        "status": "active"
+    },
+    {
+        "id": 8171870,
+        "name": "Chandraayan Patil",
+        "email": "chandraayan_patil@lebsack.example",
+        "gender": "male",
+        "status": "inactive"
+    },
+    {
+        "id": 8171869,
+        "name": "Miss Hiranya Mehrotra",
+        "email": "mehrotra_miss_hiranya@osinski.test",
+        "gender": "female",
+        "status": "inactive"
+    },
+    {
+        "id": 8171868,
+        "name": "Atmaja Prajapat",
+        "email": "atmaja_prajapat@macgyver.test",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8171867,
+        "name": "Gemini Johar",
+        "email": "johar_gemini@huels.test",
+        "gender": "male",
+        "status": "inactive"
+    },
+    {
+        "id": 8171866,
+        "name": "Narendra Desai",
+        "email": "desai_narendra@marvin-ruecker.example",
+        "gender": "female",
+        "status": "inactive"
+    }
+]
+2025-10-07 11:09:06 [Test worker] INFO  ApiRequest - Performed GET public/v2/users
+2025-10-07 11:09:08 [Test worker] WARN  ApiRequest - Response is 
+[
+    {
+        "id": 8172209,
         "name": "Sam",
-        "email": "sam16@gmail.com",
+        "email": "emil07@gmail.com",
         "gender": "male",
         "status": "active"
     },
     {
-        "id": 8170370,
+        "id": 8171875,
+        "name": "Mr. Dhanadeepa Mehrotra",
+        "email": "mehrotra_mr_dhanadeepa@jenkins.example",
+        "gender": "female",
+        "status": "inactive"
+    },
+    {
+        "id": 8171874,
+        "name": "Budhil Guneta",
+        "email": "guneta_budhil@dicki.test",
+        "gender": "female",
+        "status": "active"
+    },
+    {
+        "id": 8171873,
+        "name": "Vedanga Adiga",
+        "email": "adiga_vedanga@ortiz-daugherty.example",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8171872,
+        "name": "Shiv Deshpande",
+        "email": "shiv_deshpande@rosenbaum-bogisich.example",
+        "gender": "female",
+        "status": "inactive"
+    },
+    {
+        "id": 8171871,
+        "name": "Devajyoti Kaul",
+        "email": "devajyoti_kaul@pagac-legros.test",
+        "gender": "female",
+        "status": "active"
+    },
+    {
+        "id": 8171870,
+        "name": "Chandraayan Patil",
+        "email": "chandraayan_patil@lebsack.example",
+        "gender": "male",
+        "status": "inactive"
+    },
+    {
+        "id": 8171869,
+        "name": "Miss Hiranya Mehrotra",
+        "email": "mehrotra_miss_hiranya@osinski.test",
+        "gender": "female",
+        "status": "inactive"
+    },
+    {
+        "id": 8171868,
+        "name": "Atmaja Prajapat",
+        "email": "atmaja_prajapat@macgyver.test",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8171867,
+        "name": "Gemini Johar",
+        "email": "johar_gemini@huels.test",
+        "gender": "male",
+        "status": "inactive"
+    }
+]
+2025-10-07 11:12:06 [Test worker] INFO  ApiRequest - Performed GET public/v2/users
+2025-10-07 11:12:06 [Test worker] WARN  ApiRequest - Response is 
+[
+    {
+        "id": 8172235,
+        "name": "m#123",
+        "email": "rrqm6d4@rmpmqczjg.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8172209,
         "name": "Sam",
-        "email": "sam15@gmail.com",
+        "email": "emil07@gmail.com",
         "gender": "male",
         "status": "active"
     },
     {
-        "id": 8170358,
-        "name": "Sam",
-        "email": "sam14@gmail.com",
+        "id": 8171875,
+        "name": "Mr. Dhanadeepa Mehrotra",
+        "email": "mehrotra_mr_dhanadeepa@jenkins.example",
+        "gender": "female",
+        "status": "inactive"
+    },
+    {
+        "id": 8171874,
+        "name": "Budhil Guneta",
+        "email": "guneta_budhil@dicki.test",
+        "gender": "female",
+        "status": "active"
+    },
+    {
+        "id": 8171873,
+        "name": "Vedanga Adiga",
+        "email": "adiga_vedanga@ortiz-daugherty.example",
         "gender": "male",
         "status": "active"
     },
     {
-        "id": 8170357,
-        "name": "Sam",
-        "email": "sam13@gmail.com",
-        "gender": "male",
+        "id": 8171872,
+        "name": "Shiv Deshpande",
+        "email": "shiv_deshpande@rosenbaum-bogisich.example",
+        "gender": "female",
+        "status": "inactive"
+    },
+    {
+        "id": 8171871,
+        "name": "Devajyoti Kaul",
+        "email": "devajyoti_kaul@pagac-legros.test",
+        "gender": "female",
         "status": "active"
     },
     {
-        "id": 8170092,
-        "name": "Sam",
-        "email": "sam11@gmail.com",
+        "id": 8171870,
+        "name": "Chandraayan Patil",
+        "email": "chandraayan_patil@lebsack.example",
         "gender": "male",
-        "status": "active"
+        "status": "inactive"
     },
     {
-        "id": 8169965,
-        "name": "John",
-        "email": "john1234@gmail.com",
-        "gender": "male",
-        "status": "active"
+        "id": 8171869,
+        "name": "Miss Hiranya Mehrotra",
+        "email": "mehrotra_miss_hiranya@osinski.test",
+        "gender": "female",
+        "status": "inactive"
     },
     {
-        "id": 8169963,
-        "name": "John",
-        "email": "john123@gmail.com",
-        "gender": "male",
-        "status": "active"
-    },
-    {
-        "id": 8169922,
-        "name": "Asan",
-        "email": "asan8@mail.ru",
-        "gender": "male",
-        "status": "active"
-    },
-    {
-        "id": 8169921,
-        "name": "Asan",
-        "email": "asan7@mail.ru",
-        "gender": "male",
-        "status": "active"
-    },
-    {
-        "id": 8169912,
-        "name": "Asan",
-        "email": "asan6@mail.ru",
+        "id": 8171868,
+        "name": "Atmaja Prajapat",
+        "email": "atmaja_prajapat@macgyver.test",
         "gender": "male",
         "status": "active"
     }
 ]
-2025-10-06 14:07:19 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
-2025-10-06 14:07:19 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Sam","email":"sam17@gmail.com","gender":"male","status":"active"}
-2025-10-06 14:07:19 [Test worker] WARN  ApiRequest - Response is 
-{
-    "id": 8170382,
-    "name": "Sam",
-    "email": "sam17@gmail.com",
-    "gender": "male",
-    "status": "active"
-}
+2025-10-07 11:21:52 [Test worker] INFO  ApiRequest - Performed GET public/v2/users
+2025-10-07 11:21:53 [Test worker] WARN  ApiRequest - Response is 
+[
+    {
+        "id": 8172235,
+        "name": "m#123",
+        "email": "rrqm6d4@rmpmqczjg.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8172209,
+        "name": "Sam",
+        "email": "emil07@gmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8171875,
+        "name": "Mr. Dhanadeepa Mehrotra",
+        "email": "mehrotra_mr_dhanadeepa@jenkins.example",
+        "gender": "female",
+        "status": "inactive"
+    },
+    {
+        "id": 8171874,
+        "name": "Budhil Guneta",
+        "email": "guneta_budhil@dicki.test",
+        "gender": "female",
+        "status": "active"
+    },
+    {
+        "id": 8171873,
+        "name": "Vedanga Adiga",
+        "email": "adiga_vedanga@ortiz-daugherty.example",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8171872,
+        "name": "Shiv Deshpande",
+        "email": "shiv_deshpande@rosenbaum-bogisich.example",
+        "gender": "female",
+        "status": "inactive"
+    },
+    {
+        "id": 8171871,
+        "name": "Devajyoti Kaul",
+        "email": "devajyoti_kaul@pagac-legros.test",
+        "gender": "female",
+        "status": "active"
+    },
+    {
+        "id": 8171870,
+        "name": "Chandraayan Patil",
+        "email": "chandraayan_patil@lebsack.example",
+        "gender": "male",
+        "status": "inactive"
+    },
+    {
+        "id": 8171869,
+        "name": "Miss Hiranya Mehrotra",
+        "email": "mehrotra_miss_hiranya@osinski.test",
+        "gender": "female",
+        "status": "inactive"
+    },
+    {
+        "id": 8171868,
+        "name": "Atmaja Prajapat",
+        "email": "atmaja_prajapat@macgyver.test",
+        "gender": "male",
+        "status": "active"
+    }
+]

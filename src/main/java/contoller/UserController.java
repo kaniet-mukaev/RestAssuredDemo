@@ -1,5 +1,6 @@
 package contoller;
 
+import io.qameta.allure.Step;
 import lombok.Getter;
 import utils.ObjectConverter;
 import entities.User;
@@ -13,11 +14,13 @@ public class UserController extends ApiRequest {
         super(URL);
     }
 
+    @Step("get all users")
     public User[] getUsers() {
         this.response = get(getEndpoint(PUBLIC, V2, USERS));
          return this.response.as(User[].class);
     }
 
+    @Step("create new user {0}")
     public User createUser(User user) {
         this.response = post(getEndpoint(PUBLIC, V2, USERS), ObjectConverter.convertJavaObjectToJsonObject(user));
         return this.response.as(User.class);
