@@ -1,6 +1,8 @@
 import asserts.ApiAssert;
+import entities.ErrorResponse;
 import entities.Post;
 import io.qameta.allure.Description;
+import io.restassured.common.mapper.TypeRef;
 import io.restassured.response.Response;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Tag;
@@ -9,21 +11,22 @@ import entities.User;
 import staticData.StatusCodes;
 import utils.EntityGenerator;
 
+import java.util.List;
+
 import static io.qameta.allure.Allure.step;
+import static org.assertj.core.api.AssertionsForInterfaceTypes.assertThat;
 import static org.hamcrest.Matchers.equalTo;
 import static staticData.ErrorMessages.EMAIL_HAS_ALREADY_BEEN_TAKEN;
+import static staticData.Fields.EMAIL;
 
 public class UserTest extends BaseApiTest{
 
-    //вложен loop
-    //проверка на не нал
-    //проверка каждого поля на тип данных
-    //gender и status могут состоять только из 2 предусмотренных вариантов
     @Test
     @Tag("smoke")
     @Description("get all user")
     void getAllUsers() {
         User[] users = gorestApp.getUserController().getUsers();
+        
         Assertions.assertEquals(10, users.length, "number of users is not equals");
         for (User user : users) {
             step("Verify that user id is not null and id is digit", () -> {
@@ -106,10 +109,16 @@ public class UserTest extends BaseApiTest{
         ApiAssert.assertThat(gorestApp.getUserController().getResponse())
                 .isCorrectStatusCode(StatusCodes.HTTP_SC_UNPROCESSABLE_ENTITY);
 
-        step("проверка валидации поля email has already been taken", () -> {
-            response.then()
-                    .body("[0].field", equalTo("email"))
-                    .body("[0].message", equalTo(EMAIL_HAS_ALREADY_BEEN_TAKEN));
+
+        step("проверка тела ошибки через entity", () -> {
+            List<ErrorResponse> errors = response.as(new TypeRef<>() {});
+
+            assertThat(errors)
+                    .isNotEmpty()
+                    .anySatisfy(error -> {
+                        assertThat(error.getField()).isEqualTo(EMAIL);
+                        assertThat(error.getMessage()).isEqualTo(EMAIL_HAS_ALREADY_BEEN_TAKEN);
+                    });
         });
     }
 }

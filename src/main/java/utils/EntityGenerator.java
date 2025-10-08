@@ -1,6 +1,7 @@
 package utils;
 
 import com.github.javafaker.Faker;
+import entities.Comment;
 import entities.Post;
 import entities.User;
 
@@ -20,6 +21,14 @@ public class EntityGenerator {
     public static Post generatePost() {
         return Post.builder()
                 .title(faker.book().title())
+                .body(faker.book().author())
+                .build();
+    }
+
+    public static Comment generateComment() {
+        return Comment.builder()
+                .name(faker.name().fullName())
+                .email(faker.internet().emailAddress())
                 .body(faker.book().author())
                 .build();
     }

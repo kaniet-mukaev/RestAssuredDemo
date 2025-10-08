@@ -55,6 +55,7 @@ dependencies {
     implementation("org.apache.logging.log4j:log4j-api:2.23.1")
     testImplementation("io.qameta.allure:allure-selenide:${allureVersion}")
     implementation("io.qameta.allure:allure-junit5:${allureVersion}")
+    implementation("io.qameta.allure:allure-rest-assured:2.30.0")
     implementation("org.aspectj:aspectjtools:1.9.22")
     implementation("org.aspectj:aspectjweaver:1.9.22")
     implementation("com.github.javafaker:javafaker:1.0.2")

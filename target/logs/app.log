@@ -1,608 +1,173 @@
-2025-10-07 10:34:49 [Test worker] INFO  ApiRequest - Performed GET public/v2/users
-2025-10-07 10:34:50 [Test worker] WARN  ApiRequest - Response is 
-[
-    {
-        "id": 8171875,
-        "name": "Mr. Dhanadeepa Mehrotra",
-        "email": "mehrotra_mr_dhanadeepa@jenkins.example",
-        "gender": "female",
-        "status": "inactive"
-    },
-    {
-        "id": 8171874,
-        "name": "Budhil Guneta",
-        "email": "guneta_budhil@dicki.test",
-        "gender": "female",
-        "status": "active"
-    },
-    {
-        "id": 8171873,
-        "name": "Vedanga Adiga",
-        "email": "adiga_vedanga@ortiz-daugherty.example",
-        "gender": "male",
-        "status": "active"
-    },
-    {
-        "id": 8171872,
-        "name": "Shiv Deshpande",
-        "email": "shiv_deshpande@rosenbaum-bogisich.example",
-        "gender": "female",
-        "status": "inactive"
-    },
-    {
-        "id": 8171871,
-        "name": "Devajyoti Kaul",
-        "email": "devajyoti_kaul@pagac-legros.test",
-        "gender": "female",
-        "status": "active"
-    },
-    {
-        "id": 8171870,
-        "name": "Chandraayan Patil",
-        "email": "chandraayan_patil@lebsack.example",
-        "gender": "male",
-        "status": "inactive"
-    },
-    {
-        "id": 8171869,
-        "name": "Miss Hiranya Mehrotra",
-        "email": "mehrotra_miss_hiranya@osinski.test",
-        "gender": "female",
-        "status": "inactive"
-    },
-    {
-        "id": 8171868,
-        "name": "Atmaja Prajapat",
-        "email": "atmaja_prajapat@macgyver.test",
-        "gender": "male",
-        "status": "active"
-    },
-    {
-        "id": 8171867,
-        "name": "Gemini Johar",
-        "email": "johar_gemini@huels.test",
-        "gender": "male",
-        "status": "inactive"
-    },
-    {
-        "id": 8171866,
-        "name": "Narendra Desai",
-        "email": "desai_narendra@marvin-ruecker.example",
-        "gender": "female",
-        "status": "inactive"
-    }
-]
-2025-10-07 10:37:34 [Test worker] INFO  ApiRequest - Performed GET public/v2/users
-2025-10-07 10:37:35 [Test worker] WARN  ApiRequest - Response is 
-[
-    {
-        "id": 8171875,
-        "name": "Mr. Dhanadeepa Mehrotra",
-        "email": "mehrotra_mr_dhanadeepa@jenkins.example",
-        "gender": "female",
-        "status": "inactive"
-    },
-    {
-        "id": 8171874,
-        "name": "Budhil Guneta",
-        "email": "guneta_budhil@dicki.test",
-        "gender": "female",
-        "status": "active"
-    },
-    {
-        "id": 8171873,
-        "name": "Vedanga Adiga",
-        "email": "adiga_vedanga@ortiz-daugherty.example",
-        "gender": "male",
-        "status": "active"
-    },
-    {
-        "id": 8171872,
-        "name": "Shiv Deshpande",
-        "email": "shiv_deshpande@rosenbaum-bogisich.example",
-        "gender": "female",
-        "status": "inactive"
-    },
-    {
-        "id": 8171871,
-        "name": "Devajyoti Kaul",
-        "email": "devajyoti_kaul@pagac-legros.test",
-        "gender": "female",
-        "status": "active"
-    },
-    {
-        "id": 8171870,
-        "name": "Chandraayan Patil",
-        "email": "chandraayan_patil@lebsack.example",
-        "gender": "male",
-        "status": "inactive"
-    },
-    {
-        "id": 8171869,
-        "name": "Miss Hiranya Mehrotra",
-        "email": "mehrotra_miss_hiranya@osinski.test",
-        "gender": "female",
-        "status": "inactive"
-    },
-    {
-        "id": 8171868,
-        "name": "Atmaja Prajapat",
-        "email": "atmaja_prajapat@macgyver.test",
-        "gender": "male",
-        "status": "active"
-    },
-    {
-        "id": 8171867,
-        "name": "Gemini Johar",
-        "email": "johar_gemini@huels.test",
-        "gender": "male",
-        "status": "inactive"
-    },
-    {
-        "id": 8171866,
-        "name": "Narendra Desai",
-        "email": "desai_narendra@marvin-ruecker.example",
-        "gender": "female",
-        "status": "inactive"
-    }
-]
-2025-10-07 11:09:06 [Test worker] INFO  ApiRequest - Performed GET public/v2/users
-2025-10-07 11:09:08 [Test worker] WARN  ApiRequest - Response is 
-[
-    {
-        "id": 8172209,
-        "name": "Sam",
-        "email": "emil07@gmail.com",
-        "gender": "male",
-        "status": "active"
-    },
-    {
-        "id": 8171875,
-        "name": "Mr. Dhanadeepa Mehrotra",
-        "email": "mehrotra_mr_dhanadeepa@jenkins.example",
-        "gender": "female",
-        "status": "inactive"
-    },
-    {
-        "id": 8171874,
-        "name": "Budhil Guneta",
-        "email": "guneta_budhil@dicki.test",
-        "gender": "female",
-        "status": "active"
-    },
-    {
-        "id": 8171873,
-        "name": "Vedanga Adiga",
-        "email": "adiga_vedanga@ortiz-daugherty.example",
-        "gender": "male",
-        "status": "active"
-    },
-    {
-        "id": 8171872,
-        "name": "Shiv Deshpande",
-        "email": "shiv_deshpande@rosenbaum-bogisich.example",
-        "gender": "female",
-        "status": "inactive"
-    },
-    {
-        "id": 8171871,
-        "name": "Devajyoti Kaul",
-        "email": "devajyoti_kaul@pagac-legros.test",
-        "gender": "female",
-        "status": "active"
-    },
-    {
-        "id": 8171870,
-        "name": "Chandraayan Patil",
-        "email": "chandraayan_patil@lebsack.example",
-        "gender": "male",
-        "status": "inactive"
-    },
-    {
-        "id": 8171869,
-        "name": "Miss Hiranya Mehrotra",
-        "email": "mehrotra_miss_hiranya@osinski.test",
-        "gender": "female",
-        "status": "inactive"
-    },
-    {
-        "id": 8171868,
-        "name": "Atmaja Prajapat",
-        "email": "atmaja_prajapat@macgyver.test",
-        "gender": "male",
-        "status": "active"
-    },
-    {
-        "id": 8171867,
-        "name": "Gemini Johar",
-        "email": "johar_gemini@huels.test",
-        "gender": "male",
-        "status": "inactive"
-    }
-]
-2025-10-07 11:12:06 [Test worker] INFO  ApiRequest - Performed GET public/v2/users
-2025-10-07 11:12:06 [Test worker] WARN  ApiRequest - Response is 
-[
-    {
-        "id": 8172235,
-        "name": "m#123",
-        "email": "rrqm6d4@rmpmqczjg.com",
-        "gender": "male",
-        "status": "active"
-    },
-    {
-        "id": 8172209,
-        "name": "Sam",
-        "email": "emil07@gmail.com",
-        "gender": "male",
-        "status": "active"
-    },
-    {
-        "id": 8171875,
-        "name": "Mr. Dhanadeepa Mehrotra",
-        "email": "mehrotra_mr_dhanadeepa@jenkins.example",
-        "gender": "female",
-        "status": "inactive"
-    },
-    {
-        "id": 8171874,
-        "name": "Budhil Guneta",
-        "email": "guneta_budhil@dicki.test",
-        "gender": "female",
-        "status": "active"
-    },
-    {
-        "id": 8171873,
-        "name": "Vedanga Adiga",
-        "email": "adiga_vedanga@ortiz-daugherty.example",
-        "gender": "male",
-        "status": "active"
-    },
-    {
-        "id": 8171872,
-        "name": "Shiv Deshpande",
-        "email": "shiv_deshpande@rosenbaum-bogisich.example",
-        "gender": "female",
-        "status": "inactive"
-    },
-    {
-        "id": 8171871,
-        "name": "Devajyoti Kaul",
-        "email": "devajyoti_kaul@pagac-legros.test",
-        "gender": "female",
-        "status": "active"
-    },
-    {
-        "id": 8171870,
-        "name": "Chandraayan Patil",
-        "email": "chandraayan_patil@lebsack.example",
-        "gender": "male",
-        "status": "inactive"
-    },
-    {
-        "id": 8171869,
-        "name": "Miss Hiranya Mehrotra",
-        "email": "mehrotra_miss_hiranya@osinski.test",
-        "gender": "female",
-        "status": "inactive"
-    },
-    {
-        "id": 8171868,
-        "name": "Atmaja Prajapat",
-        "email": "atmaja_prajapat@macgyver.test",
-        "gender": "male",
-        "status": "active"
-    }
-]
-2025-10-07 11:21:52 [Test worker] INFO  ApiRequest - Performed GET public/v2/users
-2025-10-07 11:21:53 [Test worker] WARN  ApiRequest - Response is 
-[
-    {
-        "id": 8172235,
-        "name": "m#123",
-        "email": "rrqm6d4@rmpmqczjg.com",
-        "gender": "male",
-        "status": "active"
-    },
-    {
-        "id": 8172209,
-        "name": "Sam",
-        "email": "emil07@gmail.com",
-        "gender": "male",
-        "status": "active"
-    },
-    {
-        "id": 8171875,
-        "name": "Mr. Dhanadeepa Mehrotra",
-        "email": "mehrotra_mr_dhanadeepa@jenkins.example",
-        "gender": "female",
-        "status": "inactive"
-    },
-    {
-        "id": 8171874,
-        "name": "Budhil Guneta",
-        "email": "guneta_budhil@dicki.test",
-        "gender": "female",
-        "status": "active"
-    },
-    {
-        "id": 8171873,
-        "name": "Vedanga Adiga",
-        "email": "adiga_vedanga@ortiz-daugherty.example",
-        "gender": "male",
-        "status": "active"
-    },
-    {
-        "id": 8171872,
-        "name": "Shiv Deshpande",
-        "email": "shiv_deshpande@rosenbaum-bogisich.example",
-        "gender": "female",
-        "status": "inactive"
-    },
-    {
-        "id": 8171871,
-        "name": "Devajyoti Kaul",
-        "email": "devajyoti_kaul@pagac-legros.test",
-        "gender": "female",
-        "status": "active"
-    },
-    {
-        "id": 8171870,
-        "name": "Chandraayan Patil",
-        "email": "chandraayan_patil@lebsack.example",
-        "gender": "male",
-        "status": "inactive"
-    },
-    {
-        "id": 8171869,
-        "name": "Miss Hiranya Mehrotra",
-        "email": "mehrotra_miss_hiranya@osinski.test",
-        "gender": "female",
-        "status": "inactive"
-    },
-    {
-        "id": 8171868,
-        "name": "Atmaja Prajapat",
-        "email": "atmaja_prajapat@macgyver.test",
-        "gender": "male",
-        "status": "active"
-    }
-]
-2025-10-07 11:54:14 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
-2025-10-07 11:54:14 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Nicholas Schulist","email":"kandis.hintz@hotmail.com","gender":"male","status":"active"}
-2025-10-07 11:54:16 [Test worker] WARN  ApiRequest - Response is 
+2025-10-08 11:58:05 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
+2025-10-08 11:58:05 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Jen Collier","email":"inga.anderson@yahoo.com","gender":"male","status":"inactive"}
+2025-10-08 11:58:07 [Test worker] WARN  ApiRequest - Response is 
 {
-    "id": 8172276,
-    "name": "Nicholas Schulist",
-    "email": "kandis.hintz@hotmail.com",
-    "gender": "male",
-    "status": "active"
-}
-2025-10-07 11:54:32 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
-2025-10-07 11:54:32 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Christia Dach","email":"ervin.ortiz@yahoo.com","gender":"female","status":"active"}
-2025-10-07 11:54:33 [Test worker] WARN  ApiRequest - Response is 
-{
-    "id": 8172277,
-    "name": "Christia Dach",
-    "email": "ervin.ortiz@yahoo.com",
-    "gender": "female",
-    "status": "active"
-}
-2025-10-07 11:57:24 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
-2025-10-07 11:57:24 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Mrs. Elicia Becker","email":"delorse.flatley@yahoo.com","gender":"male","status":"inactive"}
-2025-10-07 11:57:24 [Test worker] WARN  ApiRequest - Response is 
-{
-    "id": 8172280,
-    "name": "Mrs. Elicia Becker",
-    "email": "delorse.flatley@yahoo.com",
+    "id": 8174917,
+    "name": "Jen Collier",
+    "email": "inga.anderson@yahoo.com",
     "gender": "male",
     "status": "inactive"
 }
-2025-10-07 11:57:35 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
-2025-10-07 11:57:35 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Ella Klein","email":"ollie.langosh@yahoo.com","gender":"female","status":"active"}
-2025-10-07 11:57:36 [Test worker] WARN  ApiRequest - Response is 
+2025-10-08 11:58:07 [Test worker] INFO  ApiRequest - Performed POST public/v2/users/8174917/posts
+2025-10-08 11:58:07 [Test worker] INFO  ApiRequest - Body is {"id":0,"user_id":0,"title":"Great Work of Time","body":"Wei Hane"}
+2025-10-08 11:58:07 [Test worker] WARN  ApiRequest - Response is 
 {
-    "id": 8172281,
-    "name": "Ella Klein",
-    "email": "ollie.langosh@yahoo.com",
-    "gender": "female",
-    "status": "active"
+    "id": 249397,
+    "user_id": 8174917,
+    "title": "Great Work of Time",
+    "body": "Wei Hane"
 }
-2025-10-07 12:02:59 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
-2025-10-07 12:02:59 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Irving Grady I","email":"adele.bechtelar@hotmail.com","gender":"male","status":"active"}
-2025-10-07 12:03:00 [Test worker] WARN  ApiRequest - Response is 
+2025-10-08 11:58:07 [Test worker] INFO  ApiRequest - Performed POST public/v2/posts/249397/comments
+2025-10-08 11:58:07 [Test worker] INFO  ApiRequest - Body is {"id":0,"post_id":0,"name":"Kaniet","email":"superemail@gmail.com","body":"Some text"}
+2025-10-08 11:58:07 [Test worker] WARN  ApiRequest - Response is 
 {
-    "id": 8172284,
-    "name": "Irving Grady I",
-    "email": "adele.bechtelar@hotmail.com",
-    "gender": "male",
-    "status": "active"
+    "id": 170380,
+    "post_id": 249397,
+    "name": "Kaniet",
+    "email": "superemail@gmail.com",
+    "body": "Some text"
 }
-2025-10-07 12:03:57 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
-2025-10-07 12:03:57 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Whitney Towne","email":"lindsey.kassulke@yahoo.com","gender":"male","status":"active"}
-2025-10-07 12:03:58 [Test worker] WARN  ApiRequest - Response is 
-{
-    "id": 8172288,
-    "name": "Whitney Towne",
-    "email": "lindsey.kassulke@yahoo.com",
-    "gender": "male",
-    "status": "active"
-}
-2025-10-07 12:05:11 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
-2025-10-07 12:05:11 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Arlen Gislason","email":"tracy.turcotte@yahoo.com","gender":"female","status":"inactive"}
-2025-10-07 12:05:12 [Test worker] WARN  ApiRequest - Response is 
-{
-    "id": 8172291,
-    "name": "Arlen Gislason",
-    "email": "tracy.turcotte@yahoo.com",
-    "gender": "female",
-    "status": "inactive"
-}
-2025-10-07 12:07:10 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
-2025-10-07 12:07:10 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Miss Kattie Wehner","email":"jen.sawayn@gmail.com","gender":"male","status":"active"}
-2025-10-07 12:07:11 [Test worker] WARN  ApiRequest - Response is 
-{
-    "id": 8172297,
-    "name": "Miss Kattie Wehner",
-    "email": "jen.sawayn@gmail.com",
-    "gender": "male",
-    "status": "active"
-}
-2025-10-07 12:07:20 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
-2025-10-07 12:07:20 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Pasquale Swift","email":"francis.becker@hotmail.com","gender":"female","status":"active"}
-2025-10-07 12:07:21 [Test worker] WARN  ApiRequest - Response is 
-{
-    "id": 8172298,
-    "name": "Pasquale Swift",
-    "email": "francis.becker@hotmail.com",
-    "gender": "female",
-    "status": "active"
-}
-2025-10-07 12:19:42 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
-2025-10-07 12:19:42 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Kaniet","email":"test@test.com","gender":"male","status":"active"}
-2025-10-07 12:19:44 [Test worker] WARN  ApiRequest - Response is 
+2025-10-08 12:27:54 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
+2025-10-08 12:27:54 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Kaniet","email":"test@test.com","gender":"male","status":"active"}
+2025-10-08 12:27:55 [Test worker] WARN  ApiRequest - Response is 
 [
     {
         "field": "email",
         "message": "has already been taken"
     }
 ]
-2025-10-07 12:32:58 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
-2025-10-07 12:32:58 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Kaniet","email":"test@test.com","gender":"male","status":"active"}
-2025-10-07 12:33:00 [Test worker] WARN  ApiRequest - Response is 
-[
-    {
-        "field": "email",
-        "message": "has already been taken"
-    }
-]
-2025-10-07 12:33:30 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
-2025-10-07 12:33:30 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Kaniet","email":"test@test.com","gender":"male","status":"active"}
-2025-10-07 12:33:30 [Test worker] WARN  ApiRequest - Response is 
-[
-    {
-        "field": "email",
-        "message": "has already been taken"
-    }
-]
-2025-10-07 12:49:50 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
-2025-10-07 12:49:50 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Kaniet","email":"test@test.com","gender":"male","status":"active"}
-2025-10-07 12:49:52 [Test worker] WARN  ApiRequest - Response is 
-[
-    {
-        "field": "email",
-        "message": "has already been taken"
-    }
-]
-2025-10-07 12:49:52 [Test worker] INFO  ApiRequest - Performed GET public/v2/posts
-2025-10-07 12:49:52 [Test worker] WARN  ApiRequest - Response is 
-[
-    {
-        "id": 249108,
-        "user_id": 8171873,
-        "title": "Triumphus numquam tandem vita deorsum culpo benigne coruscus.",
-        "body": "Accedo abeo conscendo. Acceptus curto absum. Claustrum ante abscido. Solium vomito cubitum. Tenetur cunae crudelis. Vester arcesso carpo. Patruus quidem dolor. Cubitum cognomen cohaero. Ut thema subito. Abstergo distinctio voluptas. Dens audax titulus. Conor vultuosus crur. Testimonium defungo speculum. Inventore creta arceo. Tribuo alioqui aegrotatio."
-    },
-    {
-        "id": 249107,
-        "user_id": 8171873,
-        "title": "Argentum curia necessitatibus aggero cunae et tego ulciscor dolor.",
-        "body": "Absorbeo aut coniecto. Ut ter convoco. Deporto calcar casso. Tego creptio non. Aveho consequatur temperantia. Certe tres dolorem. Sono velit viridis. Uxor adfectus tollo. Demergo incidunt testimonium. Vesica dolor viridis. Trepide adaugeo cubo. Aedificium dedecor conturbo. Tepidus urbs defluo. Viscus repudiandae comitatus. Astrum aestas tremo. Auxilium calcar desparatus."
-    },
-    {
-        "id": 249106,
-        "user_id": 8171872,
-        "title": "Capio ut cometes advenio avarus.",
-        "body": "Succedo denique accommodo. Timidus sono virgo. Eos aranea vinitor. Quia torqueo aggero. Vomito aperio casus. Vulariter et synagoga. Uxor doloremque adnuo. Amiculum consequatur deludo. Acsi fugiat abscido. Utrimque surculus ipsam. Speciosus vindico dicta. Videlicet audeo ceno. Totam suggero adopto. Deduco tondeo careo. Clibanus sophismata tam."
-    },
-    {
-        "id": 249105,
-        "user_id": 8171872,
-        "title": "Alveus vociferor triginta accusamus ceno.",
-        "body": "Aut umquam abduco. Depulso suadeo bibo. Aestivus temptatio deporto. Doloribus virtus tabernus. Tamquam demulceo abutor. Iusto arbor turba. Non amita vorax. Venia cogito labore. Tunc adstringo ante. Cenaculum molestias laborum. Copia ceno tego. Suppellex depraedor atrocitas. Ex arcesso stipes. Vesper vinum quibusdam. Apparatus antepono attonbitus. Voluptatibus abstergo argumentum. Tot campana aut. Vita congregatio solum. Provident trado quia."
-    },
-    {
-        "id": 249104,
-        "user_id": 8171871,
-        "title": "Trado curatio suus illum centum.",
-        "body": "Debeo voluptatem dedico. Culpo odit cornu. Cotidie adsum color. Victus venia talis. Ante avaritia synagoga. Amplexus demitto auditor. Tubineus tamisium vomica. Alveus voluptas vis. Studio conitor tempora. Sumo et numquam. Studio curto coadunatio."
-    },
-    {
-        "id": 249103,
-        "user_id": 8171870,
-        "title": "Nulla eum tremo calcar aequus.",
-        "body": "Totus annus ulciscor. Sit voluptas ubi. Voluntarius et textus. Turpe aeternus asperiores. Quibusdam venio cado. Undique adultus atavus. Sint animi quo. Comminor trucido nesciunt. Apud creber adfero. Cometes absum nobis. Abstergo cilicium charisma. Capio sum maiores. Voluptas qui audentia. Qui dens cerno. Subseco undique coepi."
-    },
-    {
-        "id": 249102,
-        "user_id": 8171870,
-        "title": "Comes certo denego terebro audentia depereo.",
-        "body": "Conduco inventore veritatis. Acies vulgo causa. Asperiores optio aut. Nobis astrum abstergo. Caritas cunae temptatio. Clam aqua armarium. Quod doloribus ager. Hic consectetur debitis. Qui vester cruentus. Caste defungo accusamus. Caecus torqueo cohibeo. Toties delego dolore. Ad bellicus ager. Suasoria totidem reiciendis. Conspergo aestas harum."
-    },
-    {
-        "id": 249101,
-        "user_id": 8171869,
-        "title": "Undique ipsa caecus vilis aer.",
-        "body": "Voro beatae cauda. Sum tabula terebro. Attonbitus super clibanus. Utrimque angelus xiphias. Eum tripudio cibus. Clamo deserunt deorsum. Qui vester dolore. Eos qui decumbo. Spiculum suus caute. Autus compello sophismata. Cur voluptas clarus. Ut summisse tunc. Ultio demonstro laudantium. Conforto subvenio solium. Curis conscendo trucido. Reprehenderit carmen ventito. Utrum avoco repudiandae. Cito doloribus theologus."
-    },
-    {
-        "id": 249100,
-        "user_id": 8171869,
-        "title": "Pauper supplanto victoria unus cum alter considero vomito.",
-        "body": "Catena sed synagoga. Stabilis cornu acsi. Thalassinus arceo dolor. Pecto dens facere. Non quod et. Culpa contabesco architecto. Sustineo autem tristis. Stipes speculum iure. Quis conscendo aufero. Defigo ab caput. Carmen attollo corroboro. Trans tenax vestigium."
-    },
-    {
-        "id": 249099,
-        "user_id": 8171868,
-        "title": "Et balbus tredecim creptio candidus cum aqua nam.",
-        "body": "Abundans viridis talio. Incidunt antiquus crepusculum. Denuncio inflammatio corpus. Adipiscor adimpleo utpote. Magni tantum decretum. Trado vicinus verus. Tonsor alveus repudiandae. Capio vitium aegrotatio. Sunt conservo cras. Canonicus demum delibero."
-    }
-]
-2025-10-07 13:03:01 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
-2025-10-07 13:03:01 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Kenyetta Heller","email":"joanne.yost@yahoo.com","gender":"female","status":"inactive"}
-2025-10-07 13:03:02 [Test worker] WARN  ApiRequest - Response is 
+2025-10-08 12:43:01 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
+2025-10-08 12:43:01 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Kaniet","email":"test@test.com","gender":"male","status":"active"}
+2025-10-08 12:43:38 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
+2025-10-08 12:43:38 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Kaniet","email":"test@test.com","gender":"male","status":"active"}
+2025-10-08 12:43:50 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
+2025-10-08 12:43:50 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Rory Dibbert","email":"kraig.murazik@hotmail.com","gender":"male","status":"active"}
+2025-10-08 12:44:30 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
+2025-10-08 12:44:30 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Haywood D'Amore","email":"tawnya.dach@yahoo.com","gender":"female","status":"active"}
+2025-10-08 12:45:57 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
+2025-10-08 12:45:57 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Quinn Kozey","email":"marjory.stoltenberg@gmail.com","gender":"male","status":"inactive"}
+2025-10-08 12:46:46 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
+2025-10-08 12:46:46 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Harriette Krajcik","email":"dane.conn@hotmail.com","gender":"female","status":"inactive"}
+2025-10-08 12:46:47 [Test worker] WARN  ApiRequest - Response is 
 {
-    "id": 8172361,
-    "name": "Kenyetta Heller",
-    "email": "joanne.yost@yahoo.com",
+    "id": 8174988,
+    "name": "Harriette Krajcik",
+    "email": "dane.conn@hotmail.com",
     "gender": "female",
     "status": "inactive"
 }
-2025-10-07 13:03:32 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
-2025-10-07 13:03:32 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Bradley Mann","email":"olinda.yundt@hotmail.com","gender":"male","status":"active"}
-2025-10-07 13:03:33 [Test worker] WARN  ApiRequest - Response is 
+2025-10-08 12:46:47 [Test worker] INFO  ApiRequest - Performed POST public/v2/users/8174988/posts
+2025-10-08 12:46:47 [Test worker] INFO  ApiRequest - Body is {"id":0,"user_id":0,"title":"Clouds of Witness","body":"Wilson Lakin"}
+2025-10-08 12:46:47 [Test worker] WARN  ApiRequest - Response is 
 {
-    "id": 8172362,
-    "name": "Bradley Mann",
-    "email": "olinda.yundt@hotmail.com",
-    "gender": "male",
-    "status": "active"
+    "id": 249409,
+    "user_id": 8174988,
+    "title": "Clouds of Witness",
+    "body": "Wilson Lakin"
 }
-2025-10-07 13:03:33 [Test worker] INFO  ApiRequest - Performed POST public/v2/users/0/posts
-2025-10-07 13:03:33 [Test worker] INFO  ApiRequest - Body is {"id":0,"user_id":0,"title":"Mother Night","body":"Angelina Terry Jr."}
-2025-10-07 13:03:34 [Test worker] WARN  ApiRequest - Response is 
+2025-10-08 12:51:22 [Test worker] INFO  AllureApiLoggerExtension - ➡️ Starting test: getAllUsers()
+2025-10-08 12:51:22 [Test worker] INFO  ApiRequest - Performed GET public/v2/users
+2025-10-08 12:51:23 [Test worker] WARN  ApiRequest - Response is 
 [
     {
-        "field": "user",
-        "message": "must exist"
+        "id": 8174988,
+        "name": "Harriette Krajcik",
+        "email": "dane.conn@hotmail.com",
+        "gender": "female",
+        "status": "inactive"
+    },
+    {
+        "id": 8174987,
+        "name": "Quinn Kozey",
+        "email": "marjory.stoltenberg@gmail.com",
+        "gender": "male",
+        "status": "inactive"
+    },
+    {
+        "id": 8174986,
+        "name": "Haywood D'Amore",
+        "email": "tawnya.dach@yahoo.com",
+        "gender": "female",
+        "status": "active"
+    },
+    {
+        "id": 8174984,
+        "name": "Rory Dibbert",
+        "email": "kraig.murazik@hotmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8174935,
+        "name": "Adelaide Hammes IV",
+        "email": "meridith.towne@yahoo.com",
+        "gender": "male",
+        "status": "inactive"
+    },
+    {
+        "id": 8174930,
+        "name": "Wyatt Rosenbaum",
+        "email": "milton.kilback@hotmail.com",
+        "gender": "male",
+        "status": "inactive"
+    },
+    {
+        "id": 8174923,
+        "name": "Stephenie Zboncak",
+        "email": "venetta.okon@yahoo.com",
+        "gender": "female",
+        "status": "inactive"
+    },
+    {
+        "id": 8174920,
+        "name": "Dwain Larkin",
+        "email": "cedrick.hilll@hotmail.com",
+        "gender": "female",
+        "status": "inactive"
+    },
+    {
+        "id": 8174917,
+        "name": "Jen Collier",
+        "email": "inga.anderson@yahoo.com",
+        "gender": "male",
+        "status": "inactive"
+    },
+    {
+        "id": 8174916,
+        "name": "Miss Todd Ziemann",
+        "email": "ima.marquardt@gmail.com",
+        "gender": "female",
+        "status": "active"
     }
 ]
-2025-10-07 13:04:42 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
-2025-10-07 13:04:42 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Vivienne Graham","email":"josef.brekke@gmail.com","gender":"male","status":"inactive"}
-2025-10-07 13:04:42 [Test worker] WARN  ApiRequest - Response is 
+2025-10-08 12:51:23 [Test worker] INFO  AllureApiLoggerExtension - ⬅️ Finished test: getAllUsers()
+2025-10-08 12:55:16 [Test worker] INFO  AllureApiLoggerExtension - ➡️ Starting test: createNewUserWithInvalidData()
+2025-10-08 12:55:16 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
+2025-10-08 12:55:16 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Kaniet","email":"test@test.com","gender":"male","status":"active"}
+2025-10-08 12:55:17 [Test worker] WARN  ApiRequest - Response is 
+[
+    {
+        "field": "email",
+        "message": "has already been taken"
+    }
+]
+2025-10-08 12:55:17 [Test worker] INFO  AllureApiLoggerExtension - ⬅️ Finished test: createNewUserWithInvalidData()
+2025-10-08 12:59:02 [Test worker] INFO  ApiRequest - Performed POST public/v2/users
+2025-10-08 12:59:02 [Test worker] INFO  ApiRequest - Body is {"id":0,"name":"Meaghan Kreiger","email":"louis.abbott@hotmail.com","gender":"male","status":"inactive"}
+2025-10-08 12:59:04 [Test worker] WARN  ApiRequest - Response is 
 {
-    "id": 8172364,
-    "name": "Vivienne Graham",
-    "email": "josef.brekke@gmail.com",
+    "id": 8175022,
+    "name": "Meaghan Kreiger",
+    "email": "louis.abbott@hotmail.com",
     "gender": "male",
     "status": "inactive"
 }
-2025-10-07 13:04:42 [Test worker] INFO  ApiRequest - Performed POST public/v2/users/8172364/posts
-2025-10-07 13:04:42 [Test worker] INFO  ApiRequest - Body is {"id":0,"user_id":0,"title":"Oh! To be in England","body":"Everette Howell DDS"}
-2025-10-07 13:04:43 [Test worker] WARN  ApiRequest - Response is 
+2025-10-08 12:59:04 [Test worker] INFO  ApiRequest - Performed POST public/v2/users/8175022/posts
+2025-10-08 12:59:04 [Test worker] INFO  ApiRequest - Body is {"id":0,"user_id":0,"title":"Unweaving the Rainbow","body":"Magdalene Moore"}
+2025-10-08 12:59:04 [Test worker] WARN  ApiRequest - Response is 
 {
-    "id": 249209,
-    "user_id": 8172364,
-    "title": "Oh! To be in England",
-    "body": "Everette Howell DDS"
+    "id": 249415,
+    "user_id": 8175022,
+    "title": "Unweaving the Rainbow",
+    "body": "Magdalene Moore"
 }
